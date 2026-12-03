@@ -1,0 +1,14 @@
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=3.0
+langchain-core>=1.0
+langchain-ollama>=1.0
+langchain-qdrant>=0.2
+qdrant-client>=1.9
+langchain-text-splitters>=1.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+tzdata  # timezone data for zoneinfo on Windows
+
+# dev
+pytest>=8
